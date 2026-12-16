@@ -10,8 +10,8 @@
 
 Summary:        DVD and Blu-ray to MKV converter and network streamer
 Name:           makemkv
-Version:        2.0.0
-Release:        2%{?dist}
+Version:        2.1.0
+Release:        1%{?dist}
 License:        GuinpinSoft inc and Mozilla Public License Version 1.1 and LGPLv2.1+
 URL:            http://www.%{name}.com/
 ExclusiveArch:  %{ix86} x86_64 aarch64 armv7hl
@@ -66,7 +66,7 @@ your favorite player on your favorite OS or on your favorite device.
 
 %prep
 %setup -q -T -c -n %{name}-%{version} -a 0 -a 1
-%patch 0 -p0
+%patch 0 -p1 -d %{name}-oss-%{version}
 cp %{SOURCE2} %{SOURCE4} %{SOURCE5} .
 
 %build
@@ -124,6 +124,9 @@ appstream-util validate-relax --nonet %{buildroot}%{_metainfodir}/%{name}.metain
 %{_libdir}/libmmbd.so.0
 
 %changelog
+* Wed Dec 16 2026 Simone Caronni <negativo17@gmail.com> - 2.1.0-1
+- Update to 2.1.0.
+
 * Fri Oct 02 2026 Simone Caronni <negativo17@gmail.com> - 2.0.0-2
 - Update AppStream metadata.
 
