@@ -2,6 +2,19 @@ From: http://www.makemkv.com/download/
 
 Revision history
 
+MakeMKV v2.1.0 (8.12.2026)
+
+  Misc improvements and bug fixes
+  Notable bug fixes:
+    Version 2.0.0 could crash reading unprotected discs
+    libmmbd was processing BD+ discs incorrectly
+    Linux version could hang accessing certain optical drives
+
+MakeMKV v2.0.0 (20.9.2026)
+
+  Almost no changes, just a version bump
+  Small improvements and bugfixes
+
 MakeMKV v1.18.4 (15.6.2026)
 
   Small improvements and bugfixes
